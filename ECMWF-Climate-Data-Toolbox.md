@@ -1,6 +1,6 @@
-#Toolbox Notes
+# Toolbox Notes
 
-##Using Data Sets
+## Using Data Sets
 Click on "Data", open the catalogue, and pick a dataset
 For that dataset, choose "Download Data"
 You can pick variables and spatial/temporal ranges
